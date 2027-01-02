@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 140">
+ <path fill="#d6d2f1" d="M0 0h300v140H0z"/><circle cx="151" cy="70" r="87" fill="#eae5ff"/>
+ <path fill="#b9b3e4" d="M0 121q16-23 51-10 25-16 47 4l95 6q55-55 107-21v40H0z"/>
+ <g fill="#fffdf2"><path id="twinkle" d="m53 33 4 12 12 4-12 4-4 12-4-12-12-4 12-4z"/><use href="#twinkle" transform="translate(204 36) scale(.75)"/><use href="#twinkle" transform="translate(177 -6) scale(.65)"/><circle cx="76" cy="27" r="3"/><circle cx="213" cy="109" r="4"/></g>
+ <ellipse cx="150" cy="126" rx="56" ry="6" fill="#786ba8" opacity=".45"/>
+ <g stroke="#283754" stroke-width="4" stroke-linejoin="round">
+ <path d="M150 111v11m-21 2h42M118 109a54 54 0 0 0 64-87M113 113 186 16" fill="none"/>
+ <circle cx="149" cy="64" r="44" fill="#66bdd4"/>
+ <path fill="#92da9c" stroke-width="2" d="m108 48 10-13 16-10 10 7-8 10 4 7-9 7-8-4-7 10 10 10 7-2 14 13-8 19-13-5-4-13-12-6-5-12zm49-25 21 8 10 15-16-3-6 9-10-3 6-10-7-5zm1 32 13-2 9 12 10 4-9 7-8 16-11-2-2-17-10-6z"/>
+ <circle cx="149" cy="64" r="44" fill="none"/>
+ <path fill="#ffb552" stroke-width="3" d="M165 38a12 12 0 1 1 24 0q0 9-12 23-12-14-12-23z"/><circle cx="177" cy="38" r="4" fill="#fffaee" stroke="none"/>
+ </g>
+</svg>
